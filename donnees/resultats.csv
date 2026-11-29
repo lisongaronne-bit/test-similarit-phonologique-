@@ -1,0 +1,14 @@
+participant,ordre,liste,type,reponse,score,date
+PVincent,1,S5,similaire,bouche couche mouch,3,2026-11-29
+PVincent,2,D3,different,cle rond just banc voie,5,2026-11-29
+PVincent,3,D1,different,llivre chaise pont fleur,3,2026-11-29
+PVincent,4,S4,similaire,verre terre pere mere serre,3,2026-11-29
+PVincent,5,D2,different,sqc huit doigt mere feu,5,2026-11-29
+PVincent,6,S1,similaire,chat rat pat drap,2,2026-11-29
+PVincent,7,S3,similaire,poule boule foule roule moule,2,2026-11-29
+PVincent,8,D4,different,mur roi sel mur lait,4,2026-11-29
+PVincent,9,S2,similaire,pain bain train main grain ,3,2026-11-29
+PVincent,10,D5,different,prix corue faim dos pied ,4,2026-11-29
+
+# similaire 13/25
+# différent 21/25
